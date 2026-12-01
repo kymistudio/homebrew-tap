@@ -1,6 +1,6 @@
 cask "memlens" do
-  version "0.1.0"
-  sha256 "1ac4b2943c582c05aeba7c3b089862f5a6fce0408af1a05fd5bcd29f07890793"
+  version "0.1.1"
+  sha256 "ab15567bf1d749d069bdf288738874a77fb1a983d777b2808373991c9fea4183"
 
   url "https://github.com/kyoangel/memlens/releases/download/v#{version}/MemLens-#{version}.dmg"
   name "MemLens"
