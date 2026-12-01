@@ -12,3 +12,4 @@ brew trust kyoangel/tap
 | Name | Install | |
 |------|---------|---|
 | [MemLens](https://github.com/kyoangel/memlens) | `brew install --cask kyoangel/tap/memlens` | macOS menu bar memory monitor for people running local AI models |
+| [LaunchdLens](https://github.com/kyoangel/launchdlens) | `brew install --cask kyoangel/tap/launchdlens` | macOS menu bar monitor that shows which of your LaunchAgents are failing, and why |
